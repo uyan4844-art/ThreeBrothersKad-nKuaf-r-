@@ -1,0 +1,86 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  padding: clamp(24px, 3vw, 32px);
+  transition: all var(--transition-normal);
+}
+
+.card:hover {
+  border-color: var(--color-accent-border);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stars {
+  display: flex;
+  gap: 3px;
+  color: var(--color-accent);
+}
+
+.starIcon {
+  color: var(--color-accent);
+}
+
+.verifiedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  color: var(--color-text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.checkIcon {
+  color: var(--color-accent);
+}
+
+.reviewText {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-s);
+  line-height: var(--line-height-body);
+  color: var(--color-text);
+  font-style: italic;
+  flex-grow: 1;
+}
+
+.footerRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.authorName {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.serviceTag {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  color: var(--color-accent);
+  margin-top: 2px;
+}
+
+.date {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--color-text-dim);
+}

@@ -1,0 +1,153 @@
+.finalCtaSection {
+  padding: clamp(40px, 6vw, 112px) 0;
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  position: relative;
+  width: 100%;
+}
+
+.ctaBox {
+  position: relative;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border-hover);
+  border-radius: var(--radius-xs);
+  padding: clamp(28px, 5vw, 72px) clamp(16px, 4vw, 64px);
+  text-align: center;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ctaBox::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 240px;
+  max-width: 80%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+}
+
+.glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(200, 169, 126, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.innerContent {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.badgeWrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  max-width: 100%;
+}
+
+.sparkleIcon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.badge {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: var(--letter-spacing-editorial);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  word-break: break-word;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 3.8vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+  word-break: break-word;
+  width: 100%;
+}
+
+.accentText {
+  font-style: italic;
+  color: var(--color-accent);
+  font-weight: 400;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  font-size: clamp(0.875rem, 1.1vw, 1.125rem);
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  max-width: 580px;
+  margin-bottom: 32px;
+  word-break: break-word;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.primaryBtn {
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.2);
+}
+
+@media (max-width: 640px) {
+  .ctaBox {
+    padding: 28px 14px;
+  }
+
+  .glow {
+    display: none;
+  }
+
+  .title br {
+    display: none;
+  }
+
+  .title {
+    font-size: 1.65rem;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    margin-bottom: 20px;
+    font-size: 0.84375rem;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .actions > * {
+    width: 100%;
+  }
+}

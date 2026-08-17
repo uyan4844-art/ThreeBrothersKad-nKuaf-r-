@@ -1,0 +1,431 @@
+.reviewsSection {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  position: relative;
+}
+
+/* AGGREGATE TRUST BANNER */
+.aggregateBanner {
+  background: linear-gradient(145deg, var(--color-bg) 0%, rgba(20, 19, 19, 0.98) 100%);
+  border: 1px solid var(--color-border-hover);
+  border-radius: var(--radius-sm);
+  padding: clamp(16px, 2.5vw, 22px) clamp(18px, 3vw, 28px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(20px, 3vw, 32px);
+  box-shadow: var(--shadow-card);
+  width: 100%;
+}
+
+.aggregateLeft {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.5vw, 28px);
+  flex-wrap: wrap;
+}
+
+.googleLogoBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.googleG {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #4285F4;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.875rem;
+  box-shadow: 0 2px 8px rgba(66, 133, 244, 0.3);
+  flex-shrink: 0;
+}
+
+.googleBadgeTextGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.googleBrandText {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: var(--letter-spacing-badge);
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.googleHighlightText {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.scoreBlock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.scoreNum {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  line-height: 1;
+}
+
+.scoreMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.starsRow {
+  display: flex;
+  gap: 2px;
+}
+
+.goldStar {
+  color: var(--color-accent);
+}
+
+.reviewCountText {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.reviewCountText strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.aggregateActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.writeReviewLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.writeReviewLink:hover {
+  border-color: var(--color-accent-border);
+  color: var(--color-accent);
+  background-color: var(--color-bg);
+}
+
+.directGoogleLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 14px;
+  background-color: rgba(200, 169, 126, 0.08);
+  border: 1px solid var(--color-accent-border);
+  border-radius: var(--radius-xs);
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.directGoogleLink:hover {
+  background-color: var(--color-accent);
+  color: #0F0E0E;
+}
+
+/* INTERACTIVE SWIPEABLE REVIEWS SLIDER */
+.sliderWrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  outline: none;
+}
+
+.sliderStage {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.featuredReviewCard {
+  background: linear-gradient(145deg, var(--color-bg) 0%, rgba(22, 21, 21, 0.96) 100%);
+  border: 1px solid var(--color-border-hover);
+  border-radius: var(--radius-sm);
+  padding: clamp(20px, 3.5vw, 36px);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  transition: border-color var(--transition-fast);
+  min-height: 240px;
+  justify-content: space-between;
+}
+
+.featuredReviewCard:hover {
+  border-color: var(--color-accent-border);
+}
+
+/* CARD HEADER */
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cardStarsAndBadge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cardStars {
+  display: flex;
+  gap: 3px;
+}
+
+.cardPlatformBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+}
+
+.cardGoogleG {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #4285F4;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.625rem;
+  font-weight: 700;
+}
+
+/* NAV CONTROLS */
+.navControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navBtn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.navBtn:hover {
+  background-color: var(--color-accent);
+  color: #0F0E0E;
+  border-color: var(--color-accent);
+  transform: scale(1.08);
+}
+
+/* CARD BODY */
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.quoteIcon {
+  color: var(--color-accent);
+  opacity: 0.6;
+}
+
+.quoteText {
+  font-family: var(--font-sans);
+  font-size: clamp(0.9rem, 1.2vw, 1.05rem);
+  line-height: 1.7;
+  color: var(--color-text);
+  font-style: italic;
+  white-space: pre-line;
+}
+
+/* CARD FOOTER */
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.authorGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.authorAvatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-accent-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.authorMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.authorName {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.authorVerified {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  color: var(--color-text-dim);
+}
+
+.verifiedCheckIcon {
+  color: var(--color-accent);
+}
+
+.counterGroup {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--color-text-dim);
+}
+
+.counterText strong {
+  color: var(--color-accent);
+}
+
+/* DOTS PAGINATION */
+.paginationDots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-border-hover);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all var(--transition-fast);
+}
+
+.dot:hover {
+  background-color: var(--color-text-muted);
+}
+
+.activeDot {
+  width: 24px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent);
+  box-shadow: 0 0 8px rgba(200, 169, 126, 0.4);
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 768px) {
+  .aggregateBanner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .aggregateLeft {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .aggregateActions {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .writeReviewLink,
+  .directGoogleLink {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .featuredReviewCard {
+    padding: 18px 14px;
+    min-height: auto;
+  }
+
+  .quoteText {
+    font-size: 0.84375rem;
+    line-height: 1.6;
+  }
+}

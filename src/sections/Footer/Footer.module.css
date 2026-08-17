@@ -1,0 +1,316 @@
+.footer {
+  background-color: #0D0C0C;
+  border-top: 1px solid var(--color-border);
+  padding-top: clamp(40px, 6vw, 72px);
+  padding-bottom: 28px;
+  position: relative;
+  width: 100%;
+}
+
+/* 3-COLUMN EDITORIAL FOOTER GRID */
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.3fr;
+  gap: clamp(28px, 4.5vw, 64px);
+  align-items: start;
+  padding-bottom: clamp(28px, 4.5vw, 48px);
+  width: 100%;
+}
+
+/* COLUMN 1: BRAND & REPUTATION */
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+
+.brandLink {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+.brandName {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+  line-height: 1.15;
+  transition: color var(--transition-fast);
+  word-break: break-word;
+}
+
+.brandLink:hover .brandName {
+  color: var(--color-accent);
+}
+
+.brandSubtitle {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  letter-spacing: var(--letter-spacing-badge);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-top: 4px;
+}
+
+.googleRatingBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+.starsRow {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.starIcon {
+  color: var(--color-accent);
+}
+
+.ratingText {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.socialRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.socialIconBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.socialIconBtn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  background-color: var(--color-surface-soft);
+  transform: translateY(-2px);
+}
+
+/* SECTION TITLES */
+.colHeader {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: var(--letter-spacing-badge);
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+  margin-bottom: 16px;
+  display: block;
+}
+
+/* COLUMN 2: NAVIGATION */
+.navCol {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.navGridList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.navItemLink {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: color var(--transition-fast), padding-left var(--transition-fast);
+  display: inline-block;
+  word-break: break-word;
+}
+
+.navItemLink:hover {
+  color: var(--color-accent);
+  padding-left: 3px;
+}
+
+/* COLUMN 3: CONTACT & HOURS */
+.contactCol {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+
+.itemIcon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.itemText {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  word-break: break-word;
+  min-width: 0;
+}
+
+.phoneGroup {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.phoneLink {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  word-break: break-word;
+}
+
+.phoneLink:hover {
+  color: var(--color-accent);
+}
+
+.phoneSep {
+  color: var(--color-text-dim);
+  font-size: 0.75rem;
+}
+
+.langSelectorWrap {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+  width: 100%;
+}
+
+/* BOTTOM BAR */
+.bottomBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+  gap: 16px;
+  width: 100%;
+}
+
+.copyrightText {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--color-text-dim);
+  margin: 0;
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.backToTopBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  padding: 4px 0;
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.backToTopBtn:hover {
+  color: var(--color-accent);
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 992px) {
+  .footerGrid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .navGridList {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding-top: 36px;
+  }
+
+  .bottomBar {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .phoneGroup {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .phoneSep {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .navGridList {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .brandName {
+    font-size: 1.35rem;
+  }
+}

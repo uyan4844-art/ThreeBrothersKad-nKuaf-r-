@@ -1,0 +1,203 @@
+.trustSection {
+  padding: clamp(40px, 5vw, 80px) 0;
+  background-color: var(--color-bg);
+  position: relative;
+  border-top: 1px solid var(--color-border);
+}
+
+.trustCard {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  padding: clamp(28px, 4.5vw, 56px);
+  display: grid;
+  grid-template-columns: 1.1fr 1px 1.4fr;
+  gap: clamp(28px, 4.5vw, 64px);
+  align-items: center;
+  box-shadow: var(--shadow-card);
+  position: relative;
+  width: 100%;
+}
+
+/* SCORE BLOCK */
+.scoreBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+}
+
+.platformLabel {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  letter-spacing: var(--letter-spacing-badge);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.scoreRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.bigScore {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+}
+
+.scoreDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.starsGroup {
+  display: flex;
+  gap: 4px;
+}
+
+.starIcon {
+  color: var(--color-accent);
+}
+
+.reviewCount {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.reviewCount strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.trustSummary {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  max-width: 420px;
+  margin-top: 4px;
+}
+
+.googleMapsLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color var(--transition-fast);
+}
+
+.googleMapsLink:hover {
+  color: var(--color-accent-hover);
+}
+
+/* DIVIDER */
+.verticalDivider {
+  width: 1px;
+  height: 100%;
+  min-height: 140px;
+  background-color: var(--color-border);
+}
+
+/* PILLARS GRID */
+.pillarsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.pillarItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.pillarIconCircle {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pillarIcon {
+  color: var(--color-accent);
+}
+
+.pillarText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pillarTitle {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+.pillarDesc {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  max-width: 440px;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1024px) {
+  .trustCard {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .verticalDivider {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .trustCard {
+    padding: 24px 16px;
+    gap: 24px;
+  }
+
+  .scoreRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .bigScore {
+    font-size: 2.8rem;
+  }
+
+  .pillarsGrid {
+    gap: 18px;
+  }
+}

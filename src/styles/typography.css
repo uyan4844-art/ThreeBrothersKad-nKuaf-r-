@@ -1,0 +1,124 @@
+:root {
+  /* ==========================================================================
+     FONT FAMILIES
+     ========================================================================== */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* ==========================================================================
+     TYPOGRAPHIC SCALE (Fluid Responsive using clamp)
+     ========================================================================== */
+  --font-size-display-xl: clamp(2.25rem, 5.5vw, 5rem);    /* 36px -> 80px */
+  --font-size-display-l: clamp(1.85rem, 4.2vw, 3.75rem);  /* 30px -> 60px */
+  --font-size-heading-xl: clamp(1.5rem, 3.2vw, 2.75rem);  /* 24px -> 44px */
+  --font-size-heading-l: clamp(1.25rem, 2.4vw, 2rem);     /* 20px -> 32px */
+  --font-size-heading-m: clamp(1.1rem, 1.6vw, 1.5rem);    /* 17.5px -> 24px */
+  --font-size-heading-s: clamp(1rem, 1.2vw, 1.25rem);     /* 16px -> 20px */
+  
+  --font-size-body-l: clamp(1rem, 1.15vw, 1.2rem);        /* 16px -> 19px */
+  --font-size-body-m: 1rem;                               /* 16px */
+  --font-size-body-s: 0.875rem;                           /* 14px */
+  --font-size-body-xs: 0.75rem;                           /* 12px */
+  
+  --font-size-label: 0.75rem;                             /* 12px */
+  --font-size-nav: 0.875rem;                              /* 14px */
+
+  /* Line Heights */
+  --line-height-tight: 1.08;
+  --line-height-display: 1.15;
+  --line-height-heading: 1.25;
+  --line-height-body: 1.65;
+  --line-height-relaxed: 1.8;
+
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.03em;
+  --letter-spacing-normal: -0.01em;
+  --letter-spacing-wide: 0.05em;
+  --letter-spacing-badge: 0.15em;
+  --letter-spacing-editorial: 0.22em;
+}
+
+/* Base Typography Elements */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--letter-spacing-normal);
+  color: var(--color-text);
+  margin: 0;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.display-xl {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-display-xl);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  font-weight: 500;
+}
+
+.display-l {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-display-l);
+  line-height: var(--line-height-display);
+  letter-spacing: var(--letter-spacing-tight);
+  font-weight: 500;
+}
+
+.heading-xl {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-xl);
+  line-height: var(--line-height-heading);
+  font-weight: 500;
+}
+
+.heading-l {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-l);
+  line-height: var(--line-height-heading);
+  font-weight: 500;
+}
+
+.heading-m {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-heading-m);
+  line-height: var(--line-height-heading);
+  font-weight: 600;
+}
+
+.body-l {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-l);
+  line-height: var(--line-height-body);
+  color: var(--color-text-muted);
+}
+
+.body-m {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-m);
+  line-height: var(--line-height-body);
+  color: var(--color-text-muted);
+}
+
+.body-s {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-s);
+  line-height: var(--line-height-body);
+  color: var(--color-text-muted);
+}
+
+.label-badge {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-label);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-editorial);
+  color: var(--color-accent);
+}
